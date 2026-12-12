@@ -16,7 +16,7 @@ Mon objectif est de faciliter mon intégration future sur un poste en CDI orient
 
 ## 🧑‍💻 Expériences professionnelles
 
-### 🔭 Technicien IT Niveau 1 & 2 — 3 ans d’expérience
+### 🔭 Technicien IT Niveau 1 & 2 - 3 ans d’expérience
 Missions principales :
 - Support système & réseaux  
 - Préparation et déploiement de postes  
@@ -33,7 +33,7 @@ Missions principales :
 
 ## 🏗️ Projets académiques
 
-### 🧱 Fondation d’une société prestataire fictive en travail de groupe — Infrastructure hybride & virtualisée
+### 🧱 Fondation d’une société prestataire fictive en travail de groupe - Infrastructure hybride & virtualisée
 
 **Objectif :** Créer une infrastructure robuste et flexible répondant à une demande client évolutive.
 
